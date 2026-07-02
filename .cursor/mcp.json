@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "teams": {
+      "command": "python3",
+      "args": [
+        "tools/mcp/teams_webhook_server.py"
+      ]
+    }
+  }
+}
